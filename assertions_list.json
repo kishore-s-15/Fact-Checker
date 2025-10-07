@@ -1,0 +1,174 @@
+[
+  {
+    "Original Statement": "```json\n[\n  {\n    \"sentence_number\": 1,\n    \"original_statement\": \"Cancer has emerged as a leading cause of death worldwide, with NCDs accounting for 72% of all deaths globally in 2016",
+    "Assertion": "```json\n[\n  {\n    \"sentence_number\": 1,\n    \"original_statement\": \"Cancer has emerged as a leading c..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2016, cancer was a leading cause of death globally, and non-communicable diseases (NCDs) contributed to 72% of all worldwide deaths",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2016, cancer was a leading cause of death..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 2,\n    \"original_statement\": \"Of the 15",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 2,\n    \"original_statement\": \"Of the 15"
+  },
+  {
+    "Original Statement": "8%) were due to cancer",
+    "Assertion": "8%) were due to cancer"
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Cancer accounted for 4",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Cancer accounted for 4"
+  },
+  {
+    "Original Statement": "2 million premature deaths caused by non-communicable diseases (NCDs)",
+    "Assertion": "2 million premature deaths caused by non-communicable diseases (NCDs)"
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 3,\n    \"original_statement\": \"Each year, 5 million people in low- and middle-income countries die from cancer, representing about 10 percent of the 50 million deaths in those countries",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 3,\n    \"original_statement\": \"Each year, 5 million people in low- ..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Annually, 5 million people in low- and middle-income countries die from cancer, which is approximately 10% of the total 50 million deaths in those regions",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Annually, 5 million people in low- and middl..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 4,\n    \"original_statement\": \"The most common cancer worldwide is lung cancer with 2",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 4,\n    \"original_statement\": \"The most common cancer worldwide is ..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2018, lung cancer was the most common cancer globally, with 2",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2018, lung cancer was the most common can..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 5,\n    \"original_statement\": \"The global cancer burden continues to demonstrate significant variation by development level and geographic region",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 5,\n    \"original_statement\": \"The global cancer burden continues t..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The global cancer burden exhibits substantial variation based on development level and geographic region",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The global cancer burden exhibits substantia..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 6,\n    \"original_statement\": \"In 2018, 45% of the estimated new cancer cases occurred in countries with very high HDI, compared with 36%, 16%, and 4% in countries with high, medium, and low HDI, respectively",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 6,\n    \"original_statement\": \"In 2018, 45% of the estimated new ca..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2018, new cancer cases by Human Development Index (HDI) level were distributed as: 45% in very high HDI, 36% in high HDI, 16% in medium HDI, and 4% in low HDI countries",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2018, new cancer cases by Human Developme..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 7,\n    \"original_statement\": \"The distribution of cancer types varies significantly by development level:\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The distribution of specific cancer types varies significantly across different human development levels",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 7,\n    \"original_statement\": \"The distribution of cancer types var..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 8,\n    \"original_statement\": \"In countries with low HDI, there is a high residual burden of infection- and poverty-related cancers, where cancers of the cervix, liver, and oesophagus are leading cancers, compared with countries with high or very high HDI, where the most frequent cancers are those of the prostate, breast, colorectum, and lung",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 8,\n    \"original_statement\": \"In countries with low HDI, there is ..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Low Human Development Index (HDI) countries have a high burden of infection- and poverty-related cancers, specifically cervix, liver, and oesophagus, while high/very high HDI countries frequently experience prostate, breast, colorectum, and lung cancers",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Low Human Development Index (HDI) countries ..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 9,\n    \"original_statement\": \"The greatest number of cancer deaths occurred in countries with high HDI, driven by the 2",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 9,\n    \"original_statement\": \"The greatest number of cancer deaths..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"High Human Development Index (HDI) countries experienced the highest number of cancer deaths, largely influenced by 2",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"High Human Development Index (HDI) countries..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 10,\n    \"original_statement\": \"However, mortality-to-incidence ratios vary substantially by development level, with lower-resource countries experiencing poorer outcomes despite lower incidence rates",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 10,\n    \"original_statement\": \"However, mortality-to-incidence rat..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Mortality-to-incidence ratios for cancer differ substantially by development level, with lower-resource countries showing poorer outcomes despite having lower cancer incidence rates",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Mortality-to-incidence ratios for cancer dif..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 11,\n    \"original_statement\": \"In the USA and other high-income countries, declines in smoking prevalence have resulted in substantial decreases in incidence rates of lung cancer and laryngeal cancer",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 11,\n    \"original_statement\": \"In the USA and other high-income co..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Declines in smoking prevalence in the USA and other high-income countries have led to significant decreases in lung cancer and laryngeal cancer incidence rates",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Declines in smoking prevalence in the USA an..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 12,\n    \"original_statement\": \"Elsewhere, and especially in low- and middle-income countries, the cancer burden from smoking continues to increase as a result of population growth and the ageing of smokers",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 12,\n    \"original_statement\": \"Elsewhere, and especially in low- a..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In low- and middle-income countries, the cancer burden linked to smoking is rising due to population growth and the aging smoker demographic",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In low- and middle-income countries, the can..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 13,\n    \"original_statement\": \"The majority of cancer cases globally now occur in LMIC, and 65% of cancer deaths worldwide occur in these countries",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 13,\n    \"original_statement\": \"The majority of cancer cases global..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Low- and middle-income countries (LMICs) now account for the majority of global cancer cases and 65% of worldwide cancer deaths",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Low- and middle-income countries (LMICs) now..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 14,\n    \"original_statement\": \"These countries face a distinct cancer profile characterized by:\",\n    \"is_testable\": false,\n    \"optimized_assertion\": \"Low- and middle-income countries (LMICs) have a distinct cancer profile",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 14,\n    \"original_statement\": \"These countries face a distinct can..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 15,\n    \"original_statement\": \"In countries with medium HDI, there is still a large burden of infection-related cancers, including cancers of the stomach, liver, and oesophagus",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 15,\n    \"original_statement\": \"In countries with medium HDI, there..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Medium Human Development Index (HDI) countries continue to face a significant burden of infection-related cancers, such as stomach, liver, and oesophagus cancers",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Medium Human Development Index (HDI) countri..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 16,\n    \"original_statement\": \"In 2012, the proportion of new cancer cases attributable to infectious agents was 25",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 16,\n    \"original_statement\": \"In 2012, the proportion of new canc..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2012, new cancer cases attributed to infectious agents by Human Development Index (HDI) were: 25",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"In 2012, new cancer cases attributed to infe..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 17,\n    \"original_statement\": \"The incidence of colon and rectal cancers varies about 25-fold from the high-income and high incidence areas (North America, Australia and New Zealand, Western Europe, and Japan) to Africa and Asia, where incidence is lowest",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 17,\n    \"original_statement\": \"The incidence of colon and rectal c..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The incidence of colon and rectal cancers shows a 25-fold variation, with highest rates in North America, Australia/New Zealand, Western Europe, and Japan, and lowest in Africa and Asia",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The incidence of colon and rectal cancers sh..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 18,\n    \"original_statement\": \"Colorectal cancer: Where rates historically have been low (particularly in Asia), they seem to be rising\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Colorectal cancer rates are rising, particularly in Asia, where they have historically been low",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 18,\n    \"original_statement\": \"Colorectal cancer: Where rates hist..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 19,\n    \"original_statement\": \"Breast cancer: Breast cancer is increasing in incidence everywhere, but more so where rates historically have been low",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 19,\n    \"original_statement\": \"Breast cancer: Breast cancer is inc..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Breast cancer incidence is increasing globally, with a more pronounced rise in regions where rates were historically low",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Breast cancer incidence is increasing global..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 20,\n    \"original_statement\": \"In China, annual increases of 3 to 4 percent are reported\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"China reports annual increases of 3% to 4% in breast cancer incidence",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 20,\n    \"original_statement\": \"In China, annual increases of 3 to ..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 21,\n    \"original_statement\": \"Liver cancer: Although it is sixth in incidence worldwide, it is third in mortality, after lung and stomach cancers",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 21,\n    \"original_statement\": \"Liver cancer: Although it is sixth ..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Globally, liver cancer ranks sixth in incidence but third in mortality, following lung and stomach cancers",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Globally, liver cancer ranks sixth in incide..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 22,\n    \"original_statement\": \"With 5-year survival at 5 percent or less even in developed countries\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"Liver cancer has a 5-year survival rate of 5% or less, even in developed countries",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 22,\n    \"original_statement\": \"With 5-year survival at 5 percent o..."
+  },
+  {
+    "Original Statement": "\"\n  },\n  {\n    \"sentence_number\": 23,\n    \"original_statement\": \"The ongoing cancer transition includes a reduction in infection-related cancers (for example, stomach and cervical cancer) that is offset by increases in cancers linked to a Westernization of lifestyle (for example, breast, prostate, and colorectal cancer)",
+    "Assertion": "\"\n  },\n  {\n    \"sentence_number\": 23,\n    \"original_statement\": \"The ongoing cancer transition inclu..."
+  },
+  {
+    "Original Statement": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The cancer transition involves a decrease in infection-related cancers (e",
+    "Assertion": "\",\n    \"is_testable\": true,\n    \"optimized_assertion\": \"The cancer transition involves a decrease in..."
+  }
+]

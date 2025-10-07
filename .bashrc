@@ -1,0 +1,2 @@
+export GEMINI_API_KEY=AIzaSyD9WWNdv2onX1giqTqXUp3TABgYISEnUQs
+export TAVILY_API_KEY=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
